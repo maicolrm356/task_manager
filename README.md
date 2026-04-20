@@ -55,7 +55,7 @@ Analizando el motor Doctrine para la consulta central de extracción de Tareas d
 ```sql
 EXPLAIN SELECT t0_.id, t0_.title, t0_.status FROM task t0_ 
 INNER JOIN user u1_ ON t0_.assigned_to_id = u1_.id 
-WHERE u1_.email = 'admin@example.com';
+WHERE u1_.email = 'admin_prueba@gmail.com';
 ```
 
 **Resultado Teórico del Analizador MySQL/MariaDB:**
