@@ -1,0 +1,3 @@
+gesdinet_jwt_refresh_token:
+    manager_type: orm
+    refresh_token_class: App\Entity\RefreshToken
